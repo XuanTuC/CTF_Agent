@@ -1,0 +1,58 @@
+# ===========================================
+# CTF Agent - Requirements
+# Python 3.10+
+# ===========================================
+
+# ============== Core Dependencies ==============
+transformers>=4.40.0
+torch>=2.0.0
+accelerate>=0.30.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# ============== Web Framework ==============
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+pydantic>=2.0.0
+
+# ============== LangChain ==============
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-text-splitters>=0.2.0
+langchain-chroma>=0.1.0
+langchain-core>=0.2.0
+
+# ============== Vector Database ==============
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# ============== RAG Document Parsing ==============
+# Docling - Professional document parsing (PDF/Word/Excel/PPT/Images)
+docling>=2.0.0
+
+# ============== RAG Intelligent Chunking ==============
+# Chonkie - Lightweight chunking library
+chonkie>=0.3.0
+
+# ============== File Processing ==============
+beautifulsoup4>=4.12.0
+ebooklib>=0.18
+pypdf2>=3.0.0
+
+# ============== SSH Remote Execution ==============
+paramiko>=3.0.0
+
+# ============== Utilities ==============
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+
+# ============== Hugging Face ==============
+huggingface-hub>=0.20.0
+safetensors>=0.4.0
+
+# ============== Optional Dependencies ==============
+# Uncomment if needed:
+# mineru  # Alternative document parser
+# rapidocr-onnxruntime  # OCR support (auto-installed with docling)

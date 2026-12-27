@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/agent/
+!/main.py
+!/rag_module.py
+!/download_models.py
+!/requirements.txt
+!/README.md
+!/LICENSE
+!/index.html
+!/agent/solver_agent.py
+!/agent/ssh_agent.py
+!/agent/readfile_agent_ssh.py
+!/agent/editfile_agent_ssh.py
+!/agent/cmd_execute_agent_ssh.py
